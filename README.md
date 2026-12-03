@@ -1,35 +1,10 @@
-# OR/MS Research Workflow
+# OR/MS 论文写作
 
-A Codex skill for theory-driven and analytically grounded operations management,
-operations research, and Management Science-style papers. It supports reading,
-research development, drafting, proof review, experiment design, and manuscript audits.
+用 `$or-ms-research-workflow` 起草或修改运筹学与运营管理论文。可以给一段原文、一个命题，或已有结果和目标期刊，直接说明希望得到的文字。
 
-## Usage
+- “把这段英文摘要压到 150 词，保留比较基准和主定理的适用条件。”
+- “根据这两个结果改写引言最后的贡献段，沿用正文术语。”
+- “把命题 2 后的讨论写成一个自然段，解释配送提前期为什么会改变最优订货量。”
+- “帮我改写从理论结果到数值分析的过渡，让读者知道下一节要回答什么。”
 
-Ask for the deliverable and supply the relevant evidence, for example:
-
-- Use $or-ms-research-workflow to assess the feasibility of this model idea.
-- Rewrite this theorem interpretation while preserving its assumptions and benchmark.
-- Draft an introduction from these preliminary results and identify unresolved claims.
-- Audit this manuscript's claims against its proofs and numerical evidence.
-
-The skill follows the user's requested scope. A section edit stays local; a full
-pre-submission audit produces an evidence-backed review log. Missing materials
-limit the conclusions that can be verified, but do not prevent useful conditional work.
-
-## Files and Workflows
-
-- [SKILL.md](SKILL.md): shared research constraints, authorization boundaries, and output defaults.
-- [manifest.yaml](manifest.yaml): route index for all research and writing modules, including abstracts.
-- [references](references/): guidance loaded for the requested task.
-- [assets](assets/): adaptable templates for structured deliverables.
-- [AGENTS.md](AGENTS.md): repository maintenance instructions.
-- [agents/openai.yaml](agents/openai.yaml): display metadata and default prompt.
-
-Terminology follows manuscript definitions, then identifiable literature, then
-neutral description. The [decision protocol](references/terminology-discipline.md)
-covers new names, conflicts, and provenance audits. New names need author approval
-before adoption; routine reuse of defined terms needs no separate approval.
-
-Annotated introductions and review samples are available through their references.
-They illustrate structure and style, not verified findings for a new manuscript.
+[写作指引](SKILL.md)包含证据、术语和符号的处理原则。[章节索引](manifest.yaml)列出摘要、引言和正文指南。需要带批注的 LaTeX 引言时，可在[引言指南](references/introduction-writing.md)中找到两份范例。

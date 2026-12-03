@@ -1,4 +1,4 @@
 interface:
-  display_name: "OM/OR Research Workflow"
-  short_description: "Research and writing workflow for OM/OR papers"
-  default_prompt: "Use $or-ms-research-workflow to critique my Management Science paper draft."
+  display_name: "OR/MS Manuscript Writing"
+  short_description: "Draft and revise OR/MS manuscript prose"
+  default_prompt: "Use $or-ms-research-workflow to revise this introduction while preserving the scope of my results."

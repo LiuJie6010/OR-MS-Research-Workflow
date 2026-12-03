@@ -1,39 +1,11 @@
-# Management Science Writing
+# Body, discussion, and narrative structure
 
-## Scope
+**Model and related work.** Introduce a model object through the decision, timing, or information it represents. When positioning the model against prior work, identify the shared benchmark and the specific feature that changes the decision problem. Preserve the cited paper's scope.
 
-Revise OM/OR main-body prose, result narratives, conclusions, and appendices so formal rigor supports a clear managerial story. Use [abstract writing](abstract-writing.md) or [introduction writing](introduction-writing.md) for those deliverables.
+**Results.** After a main proposition, explain which model feature drives the result and what changes relative to the benchmark. Preserve distinctions such as an upper bound versus an attained value, or savings of the same order versus equal savings. If a sufficient condition fails, the result leaves that case open unless the paper analyzes it separately. A technical lemma may need only a sentence explaining its role in the next argument.
 
-Work from the supplied section, audience, results, benchmarks, assumptions, proof status, and local style constraints. Preserve the shared research invariants in [SKILL.md](../SKILL.md); report only material missing context.
+**Numerical findings and implications.** Tie a comparison to the tested instances, metric, and baseline. When a result supports managerial action, identify who can act, what they can observe at the time, and in which regime the action follows. If the evidence establishes only a pattern, report the pattern.
 
-## Writing Decisions
+**Transitions and conclusions.** For a narrative revision, locate the point where a reader loses the connection. For example, if a policy follows a structural result, explain which property motivates the policy before stating its guarantee. Close on the answer to the opening decision question and the condition that matters for applying it.
 
-- Make the managerial or economic question visible and explain the trade-off behind the central result.
-- State what the result improves, matches, relaxes, or diagnoses relative to its benchmark.
-- Explain the operational meaning of structural properties such as monotonicity, convexity, sparsity, or connectivity when relevant to the paragraph.
-- Distinguish theorem-level guarantees from informal interpretation, proxies, diagnostics, and design suggestions. A rigorously proved bound is still a formal result; an unproved prescription based on it is not.
-- Preserve constants, thresholds, asymptotic hypotheses, feasible sets, and comparison definitions.
-- Check affected terminology and notation. Load [terminology discipline](terminology-discipline.md) for naming, conflicts, or provenance questions; preserve routine defined terms without repeating its full protocol.
-- Use concise academic prose and concrete verbs. Avoid decorative novelty claims and vague praise. By default, avoid em dashes and semicolons in manuscript prose; follow explicit author style requests. Annotation and punctuation preferences are not approval gates.
-
-## Conditional Supporting Guides
-
-Load only when the local problem requires more detail:
-
-- [Theorem interpretation](theorem-interpretation.md): mathematical content, mechanism, economic meaning, and supported implications of a result.
-- [Managerial insights](managerial-insights.md): evidence for a recommendation, its regime, operational action, and limits.
-- [Proof rigor](proof-rigor.md): uncertain validity, assumptions, constants, proof obligations, or boundary cases.
-
-These are diagnostic lenses, not compulsory sections after every lemma. Explain a guarantee's scope without inventing a failure outside it, and do not add a managerial action that the result does not support.
-
-## Output
-
-Return the requested polished prose. Separately note material claim calibration, missing evidence, or notation and terminology decisions. Include a broader audit or detailed explanation only when requested or needed to understand a substantive change.
-
-## Common Failure Modes
-
-- Saying "optimal" without a feasible set or benchmark.
-- Saying "same savings" when only same-order savings are proved.
-- Presenting a design suggestion as a proved guarantee.
-- Making the introduction promise more than the body supports.
-- Renaming a defined object for stylistic variety or changing its meaning during polish.
+Follow the author's local style. In manuscript prose, the existing preference is to avoid em dashes and semicolons unless requested.
