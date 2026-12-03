@@ -2,6 +2,8 @@
 
 These instructions apply to maintenance of this skill repository.
 
+Write all skill instructions, documentation, metadata descriptions, and examples in English.
+
 - Keep research behavior in [SKILL.md](SKILL.md), task-specific detail in references, and route metadata in [manifest.yaml](manifest.yaml). README describes usage; assets and samples are examples, not additional authority.
 - Follow the user's requested scope and existing session authorization, subject to higher-priority instructions and tool permissions. Complete authorized local edits without repeated confirmation. This repository does not authorize publishing, sending messages, changing account settings, or modifying other installed skills.
 - Preserve the skill's evidence standards, notation consistency, terminology provenance and author decisions. Do not turn a paper-specific convention into a general rule without supporting evidence.

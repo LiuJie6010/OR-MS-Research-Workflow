@@ -5,7 +5,7 @@ description: Draft and revise operations research and operations management manu
 
 # OR/MS Manuscript Writing
 
-Follow the author's requested language, format, and depth of edit. For a polish, preserve the argument, voice, and LaTeX commands that carry meaning. For a rewrite, use the supplied results and sources to build the argument. Return the requested text directly. Flag a missing source, unsupported claim, or unresolved author decision separately when it affects the draft.
+Write manuscript prose in English unless the author requests another language. Follow the requested format and depth of edit. For a polish, preserve the argument, voice, and LaTeX commands that carry meaning. For a rewrite, use the supplied results and sources to build the argument. Return the requested text directly. Flag a missing source, unsupported claim, or unresolved author decision separately when it affects the draft.
 
 Work with the evidence available. If a passage needs clarification, finish the parts you can support and identify the specific point for the author. Check the claims touched by the edit and their dependencies. For editorial feedback, lead with the change that matters most to the reader. Delegate only at the author's request.
 
